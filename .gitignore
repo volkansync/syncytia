@@ -1,0 +1,4 @@
+target/
+.workstation/
+__pycache__/
+.env*
